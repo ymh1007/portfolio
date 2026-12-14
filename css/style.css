@@ -1,0 +1,129 @@
+@charset 'utf-8';
+html {
+    font-family: 'Pretendard';
+    font-size: 14px;
+    color: #111;
+}
+body {
+    transition: background-color 0.8s ease;
+}
+a {
+    color: #111;
+    text-decoration: none;
+}
+img {
+    width: 100%;
+}
+.wrap {
+    padding: 0 10% 7%;
+}
+.top {
+    padding-top: 10%;
+    font-size: 12rem;
+    font-weight: 600;
+}
+.project-wrap {
+    display: flex;
+    perspective: 1000px;
+    margin-top: 7%;
+    padding-bottom: 10%;
+}
+.project {
+    transition: transform 0.1s ease-out;
+    will-change: transform;
+}
+.project1 {
+    width: 60%;
+    margin-left: auto;
+}
+.project-img {
+    position: relative;
+    aspect-ratio: 1536 / 1024;
+}
+.project-img div {
+    position: absolute;
+    width: 100%;
+}
+.project-video {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+.project-video:hover {
+    opacity: 1;
+}
+.project-video div {
+    width: 90%;
+}
+.project-video video {
+    width: 100%;
+}
+.project-text {
+    padding: 0.5rem 0 0 0.5rem;
+}
+.project-name {
+    font-size: 3rem;
+    font-weight: 600;
+}
+.project-text1 {
+    padding: 0.2rem 0 0.3rem;
+    font-size: 1.5rem;
+    color: #555;
+}
+.project-code span {
+    margin-right: 0.1rem;
+    padding: 0.1rem 0.4rem;
+    border: 1px solid #aaa;
+    border-radius: 3rem;
+    font-size: 0.7rem;
+    color: #555;
+}
+.project2 {
+    width: 60%;
+}
+.wrap2 {
+    background-color: #000;
+}
+.wrap2 .project-text, .wrap6 .project-text, .wrap2 .top, .wrap6 .top {
+    color: #fff;
+}
+.wrap2 .project-text1, .wrap6 .project-text1 {
+    color: rgba(255, 255, 255, 0.7);
+}
+.wrap3 {
+    background-color: #efab0c;
+}
+.project3 {
+    width: 60%;
+    margin: 0 auto;
+}
+.wrap4 {
+    background-color: #fdf6ce;
+}
+.wrap6 {
+    background-color: #000;
+}
+@media (max-width: 1440px) {
+    .top {
+        font-size: 8rem;
+    }
+    .project-name {
+        font-size: 1.7rem;
+    }
+    .project-text1 {
+        font-size: 1rem;
+    }
+}
+@media (max-width: 480px) {
+    .top {
+        padding-top: 20%;
+        padding-bottom: 5%;
+        font-size: 4rem;
+    }
+    .project {
+        width: 100%;
+    }
+}
